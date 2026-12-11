@@ -42,3 +42,8 @@ On receiving `ksf_event_closed`:
 - BON: EXTERNAL attendee (contractor, not on task) is still offered expense
   attachment (membership does not gate spend).
 - CAN: 0 attendees -> no expense prompts, no error.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_TravelExpense/ProjectDcs/UC-EXPENSE-007-001-new-or-existing-expense.md`
+**Tests:** UAT-EXPENSE-002

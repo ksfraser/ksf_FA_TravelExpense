@@ -46,3 +46,8 @@ hook_invoke_all('expense_reimbursed', [
 
 - FR-APPROVAL-001-001: Approval chain engine
 - FR-EXPENSE-001-001: Expense entry
+
+## Relationships
+
+**Use Cases:** `ksf_FA_TravelExpense/ProjectDcs/UC-TE-001-expense-claim-module.md`
+**Tests:** UAT-EXPENSE-001

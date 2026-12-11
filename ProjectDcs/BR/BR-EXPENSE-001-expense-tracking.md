@@ -127,3 +127,8 @@ hook_invoke_first('contract_get_billing_rule', [
 - ksf_FA_Teams (approval chain)
 - ksf_FA_RBAC (permission checks)
 - ksf_FA_Common (EncryptedFields for receipt storage)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_TravelExpense/ProjectDcs/UC-TE-001-expense-claim-module.md`
+**Tests:** UAT-EXPENSE-001, UT-EXPENSE-001-001-001

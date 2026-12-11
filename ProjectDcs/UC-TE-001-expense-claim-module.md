@@ -1,6 +1,6 @@
 # UC-TE-001 — Expense Claim module
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000061
+@BABOK Related: UC-TE-001, BR-EXPENSE-001, FR-EXPENSE-001-001, FR-EXPENSE-001-002
 Status: Imported (new / open) — needs review
 Module: ksf_FA_TravelExpense
 Imported as: Use Case (Mantis type: IDEA)
@@ -35,7 +35,9 @@ Could be a Contact Form 7 tie-in. Does CF7 allow us to choose projects?
 
 ## Relationships
 
-**Parent:** _none (root requirement)_
+**Requirements covered:** FR-EXPENSE-001-001, FR-EXPENSE-001-002
+
+**Parent:** `ksf_FA_TravelExpense/ProjectDcs/BR/BR-EXPENSE-001-expense-tracking.md`
 
 **Children:** _none_
 

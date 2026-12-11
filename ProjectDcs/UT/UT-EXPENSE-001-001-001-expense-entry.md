@@ -1,5 +1,7 @@
 # UT-EXPENSE-001-001-001 - Expense Report Entry
 
+@BABOK Related: UT-EXPENSE-001-001-001, UC-TE-001, BR-EXPENSE-001, FR-EXPENSE-001-001
+
 ## Unit Test
 
 **Module**: TravelExpense
@@ -114,3 +116,9 @@ $line = new ExpenseLine([
 $this->assertEquals(100.00, $line->getAmount());
 $this->assertEquals(110.00, $line->getAmountBase());
 ```
+
+## Relationships
+
+**Parent:** `ksf_FA_TravelExpense/ProjectDcs/UC-TE-001-expense-claim-module.md`
+**Requirements covered:** BR-EXPENSE-001, FR-EXPENSE-001-001
+**Tests:** _none_

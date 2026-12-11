@@ -1,5 +1,7 @@
 # UAT-EXPENSE-001 - Expense Tracking UAT Plan
 
+@BABOK Related: UAT-EXPENSE-001, UC-TE-001, BR-EXPENSE-001, FR-EXPENSE-001-001, FR-EXPENSE-001-002
+
 ## User Acceptance Testing
 
 **Module**: TravelExpense
@@ -84,3 +86,9 @@
 | Employee | | | |
 | Manager | | | |
 | Finance Clerk | | | |
+
+## Relationships
+
+**Parent:** `ksf_FA_TravelExpense/ProjectDcs/UC-TE-001-expense-claim-module.md`
+**Requirements covered:** BR-EXPENSE-001, FR-EXPENSE-001-001, FR-EXPENSE-001-002
+**Tests:** _none_

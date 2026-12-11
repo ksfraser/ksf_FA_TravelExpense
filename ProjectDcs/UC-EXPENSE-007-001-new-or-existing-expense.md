@@ -1,6 +1,6 @@
 # UC-EXPENSE-007-001 — Attendee attaches event spend to NEW or EXISTING report
 
-@BABOK Related: BR-007; FR-EXPENSE-007-001 (new-or-existing); UC-CAL-007-001
+@BABOK Related: UC-EXPENSE-007-001, BR-007, FR-EXPENSE-007-001
 (close flow that triggers this).
 Status: Approved — BABOK; implementation parks next stage.
 Module: ksf_FA_TravelExpense (subscriber VIA `ksf_event_closed`).
@@ -33,3 +33,10 @@ Module: ksf_FA_TravelExpense (subscriber VIA `ksf_event_closed`).
 ## Acceptance
 - ARI: NEW -> exactly one header + the event's lines; redelivery -> no change.
 - BON: EXISTING -> prior lines + event lines both present on R.
+
+## Relationships
+
+**Parent:** `ksf_FA_TravelExpense/ProjectDcs/BR-007_cross-module-event-close-hook.md`
+**Children:** _none_
+**Requirements covered:** FR-EXPENSE-007-001
+**Tests:** UAT-EXPENSE-002

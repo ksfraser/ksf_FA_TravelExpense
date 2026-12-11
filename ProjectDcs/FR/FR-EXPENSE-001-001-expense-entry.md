@@ -65,3 +65,8 @@ $calculated = calculateAdjustment($baseAmount, $adjustmentType);
 // +25.00 = 125.00
 // =150.00 = 150.00
 ```
+
+## Relationships
+
+**Use Cases:** `ksf_FA_TravelExpense/ProjectDcs/UC-TE-001-expense-claim-module.md`
+**Tests:** UAT-EXPENSE-001, UT-EXPENSE-001-001-001
